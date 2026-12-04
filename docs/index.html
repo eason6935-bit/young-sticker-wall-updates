@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Young 贴纸乐园 · 把想念贴在你的桌面上</title>
+<style>
+  :root{--bg:#FAF8F3;--ink:#1f2430;--muted:#6b7280;--line:#e6e2d8;--accent:#2f6fd0;--card:#fff;--radius:16px}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;line-height:1.7}
+  .wrap{max-width:900px;margin:0 auto;padding:0 20px 80px}
+  header{text-align:center;padding:64px 0 40px}
+  header h1{font-size:40px;margin:0 0 8px;letter-spacing:1px}
+  header .tag{color:var(--muted);font-size:17px}
+  .video{background:#000;border-radius:var(--radius);aspect-ratio:16/9;display:flex;align-items:center;justify-content:center;overflow:hidden;margin-bottom:48px}
+  .video video{width:100%;height:100%;object-fit:contain}
+  .video .ph{color:#9aa0aa;font-size:15px}
+  h2{font-size:24px;margin:0 0 8px}
+  .lead{color:var(--muted);margin:0 0 32px}
+  .features{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin-bottom:56px}
+  .feature{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px}
+  .feature b{display:block;font-size:16px;margin-bottom:4px}
+  .feature span{font-size:14px;color:var(--muted)}
+  .dl-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:28px}
+  .card .os{font-size:22px;font-weight:600;margin:0 0 4px}
+  .card .meta{color:var(--muted);font-size:14px;margin:0 0 22px}
+  .btn{display:block;width:100%;text-align:center;background:var(--accent);color:#fff;text-decoration:none;padding:13px;border-radius:10px;font-size:16px;font-weight:600;margin-bottom:12px}
+  .btn:hover{opacity:.9}
+  .sub{display:flex;justify-content:space-between;align-items:center;font-size:14px;color:var(--muted);gap:10px}
+  .sub a{color:var(--accent);text-decoration:none}
+  .sub a:hover{text-decoration:underline}
+  .count{white-space:nowrap}
+  footer{text-align:center;color:var(--muted);font-size:13px;margin-top:64px;padding-top:24px;border-top:1px solid var(--line)}
+  @media(max-width:600px){header h1{font-size:30px}.card{padding:20px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>Young 贴纸乐园</h1>
+    <div class="tag">把想念贴在你的桌面上</div>
+  </header>
+
+  <div class="video" id="videoBox">
+    <div class="ph" id="videoPh">演示视频 · 贴纸落到桌面的效果</div>
+    <video id="demoVideo" style="display:none" controls playsinline></video>
+  </div>
+
+  <h2>产品介绍</h2>
+  <p class="lead">选好贴纸，它们会像真的贴纸一样落到你的桌面上，自然堆叠、随手拨动。支持自定义贴纸与背景、开机自启、桌面常驻。</p>
+  <div class="features">
+    <div class="feature"><b>500 张曹杨 Young 贴纸</b><span>真人、卡通、各时期形象，去重精选</span></div>
+    <div class="feature"><b>真实物理效果</b><span>落地、堆叠、碰撞、鼠标拨动</span></div>
+    <div class="feature"><b>自由搭配</b><span>自定义贴纸、背景、开机自启</span></div>
+  </div>
+
+  <h2>下载</h2>
+  <p class="lead">点击即下载，无需网盘。下载量为对应平台安装包的实际下载次数。</p>
+  <div class="dl-grid">
+    <div class="card">
+      <div class="os">macOS 版</div>
+      <div class="meta">1.0.5 · macOS 13+ · Apple 芯片与 Intel</div>
+      <a class="btn" id="macBtn" href="https://github.com/eason6935-bit/young-sticker-wall-updates/releases/download/v1.0.5/YoungStickerWall-macOS-1.0.5.dmg">直接下载 · dmg</a>
+      <div class="sub">
+        <a href="Young贴纸乐园-macOS使用说明.pdf" target="_blank">安装使用说明（PDF）</a>
+        <span class="count" id="macCount">已下载 — 次</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="os">Windows 版</div>
+      <div class="meta">1.0.1 · Windows 10 2004+ / 11 · 64 位</div>
+      <a class="btn" id="winBtn" href="https://github.com/eason6935-bit/young-sticker-wall-updates/releases/download/win-v1.0.1/YoungStickerWall-Setup.exe">直接下载 · exe</a>
+      <div class="sub">
+        <a href="Young贴纸乐园-Windows安装说明.pdf" target="_blank">安装使用说明（PDF）</a>
+        <span class="count" id="winCount">已下载 — 次</span>
+      </div>
+    </div>
+  </div>
+
+  <footer>Young 贴纸乐园 · 每次想念，仅你可见</footer>
+</div>
+
+<script>
+const REPO='eason6935-bit/young-sticker-wall-updates';
+const TAGS={mac:'v1.0.5',win:'win-v1.0.1'};
+const ASSETS={mac:'YoungStickerWall-macOS-1.0.5.dmg',win:'YoungStickerWall-Setup.exe'};
+
+async function loads(tag,key){
+  try{
+    const r=await fetch('https://api.github.com/repos/'+REPO+'/releases/tags/'+tag,{cache:'no-store'});
+    if(!r.ok) throw 0;
+    const d=await r.json();
+    const a=(d.assets||[]).find(x=>x.name===ASSETS[key]);
+    if(a && typeof a.download_count==='number'){
+      document.getElementById(key+'Count').textContent='已下载 '+a.download_count.toLocaleString()+' 次';
+    }
+  }catch(e){}
+}
+function loadAll(){loads(TAGS.mac,'mac');loads(TAGS.win,'win')}
+loadAll();
+
+const v=document.getElementById('demoVideo');
+v.addEventListener('loadeddata',()=>{document.getElementById('videoPh').style.display='none';v.style.display='block'});
+v.src='demo.mp4';
+v.load();
+</script>
+</body>
+</html>
