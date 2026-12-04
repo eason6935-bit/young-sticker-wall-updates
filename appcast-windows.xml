@@ -6,6 +6,20 @@
     <description>Young 贴纸乐园 Windows 最新版</description>
     <language>zh-cn</language>
     <item>
+      <title>Windows 1.0.1</title>
+      <pubDate>Fri, 04 Dec 2026 18:58:56 +0800</pubDate>
+      <sparkle:version>101</sparkle:version>
+      <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>19041</sparkle:minimumSystemVersion>
+      <description><![CDATA[更新源迁移至 eason6935-bit，功能与 1.0.0 一致。]]></description>
+      <enclosure url="https://ghfast.top/https://github.com/eason6935-bit/young-sticker-wall-updates/releases/download/win-v1.0.1/YoungStickerWall-Windows-1.0.1.zip" length="75125228" type="application/octet-stream"
+                 sparkle:edSignature="tOuXXeTCKEoU1WVbxEDD9jGpiyfR0XLqtU/1RD5WJGVytowvxbfO/m3pQ+Z0ZikwVVp8VyPyp0qt7/fZ7xNtCQ=="/>
+      <otaMirrors>
+        <otaUrl>https://ghfast.top/https://github.com/eason6935-bit/young-sticker-wall-updates/releases/download/win-v1.0.1/YoungStickerWall-Windows-1.0.1.zip</otaUrl>
+        <otaUrl>https://github.com/eason6935-bit/young-sticker-wall-updates/releases/download/win-v1.0.1/YoungStickerWall-Windows-1.0.1.zip</otaUrl>
+      </otaMirrors>
+    </item>
+<item>
       <title>Windows 1.0.0</title>
       <pubDate>Fri, 04 Dec 2026 15:23:19 +0800</pubDate>
       <sparkle:version>100</sparkle:version>
