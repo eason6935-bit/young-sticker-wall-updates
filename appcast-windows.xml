@@ -7,13 +7,13 @@
     <language>zh-cn</language>
     <item>
       <title>Windows 1.0.2</title>
-      <pubDate>Mon, 07 Dec 2026 12:57:46 +0800</pubDate>
+      <pubDate>Mon, 07 Dec 2026 15:51:13 +0800</pubDate>
       <sparkle:version>102</sparkle:version>
       <sparkle:shortVersionString>1.0.2</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>19041</sparkle:minimumSystemVersion>
-      <description><![CDATA[修复安装向导卡住、Windows 假标题栏、贴纸格子空白；物理与性能修复]]></description>
-      <enclosure url="https://ghfast.top/https://github.com/eason6935-bit/young-sticker-wall-updates/releases/download/win-v1.0.2/YoungStickerWall-Windows-1.0.2.zip" length="75120591" type="application/octet-stream"
-                 sparkle:edSignature="VxlTZDduX8+6Gtzxc8zPEKlrHUo3P6966/KiwBD0h4C9N7wB+OEkRYFwd1nCOXu4yaUr3CqrEbAIlnDI+zzjCg=="/>
+      <description><![CDATA[移除安装向导底部「蓝木平台」署名；Setup 与 OTA App 本体同步清理，安装逻辑与内置素材不变。]]></description>
+      <enclosure url="https://ghfast.top/https://github.com/eason6935-bit/young-sticker-wall-updates/releases/download/win-v1.0.2/YoungStickerWall-Windows-1.0.2.zip" length="75120572" type="application/octet-stream"
+                 sparkle:edSignature="aGvqp1p0xjYXpiwQrzNiso5hAOhLC7PmQJLpP1WSOdsahe2DhTlTTZs5PUK2+ojDFlpKMrkpdD4QDDK2/fAADQ=="/>
       <otaMirrors>
         <otaUrl>https://ghfast.top/https://github.com/eason6935-bit/young-sticker-wall-updates/releases/download/win-v1.0.2/YoungStickerWall-Windows-1.0.2.zip</otaUrl>
         <otaUrl>https://github.com/eason6935-bit/young-sticker-wall-updates/releases/download/win-v1.0.2/YoungStickerWall-Windows-1.0.2.zip</otaUrl>
