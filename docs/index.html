@@ -14,13 +14,13 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#07182f">
 <link rel="icon" href="favicon.png" type="image/png">
-<link rel="stylesheet" href="assets/site.css?v=20261207c">
+<link rel="stylesheet" href="assets/site.css?v=20261207f">
 </head>
 <body>
 
 <header class="site-nav">
   <div class="wrap">
-    <a class="brand" href="#top">白菜卷🥬 的电子物料</a>
+    <a class="brand" href="#top">白菜卷&#x1F96C; 的电子物料</a>
     <a class="nav-action" href="#download">下载应用</a>
   </div>
 </header>
@@ -28,8 +28,8 @@
 <main>
 
 <section class="hero" id="top">
-  <div class="wrap hero-grid">
-    <div class="hero-copy" data-enter>
+  <div class="wrap intro-grid">
+    <div class="intro-copy" data-enter>
       <h1>桌面上的<br><em>Young</em></h1>
       <p class="hero-lede">可互动的曹杨桌面。500 张贴纸，随手拨动、自然堆叠。</p>
       <div class="hero-actions">
@@ -61,36 +61,23 @@
   </div>
 </div>
 
-
-<section class="section feature feature--flip" id="library">
-  <div class="wrap feature-grid">
-    <div class="feature-text">
-      <h2>500 张贴纸，<br>还会一直加</h2>
-      <p>真人、卡通、各个时期的形象，逐张甄别去重。全部内置，装好就能用，后续通过应用内更新持续补充。</p>
-      <p class="meta">离线可用 / 无需网盘 / 应用内升级</p>
-    </div>
-    <div class="feature-visual">
-      <img src="assets/img/demo-2.webp" alt="自定义面板里可选的贴纸库" width="1920" height="1335">
-    </div>
-  </div>
-</section>
-
-<section class="section feature" id="custom">
-  <div class="wrap feature-grid">
-    <div class="feature-text">
-      <h2>桌面长什么样，<br>你自己定</h2>
-      <p>挑贴纸、调大小、换背景、定水印位置，改完点一下就同步到桌面。开机自动开启，也能随时关。</p>
-      <p class="meta">尺寸调节 / 背景纹理 / 颜色与主题</p>
-    </div>
-    <div class="feature-visual feature-visual--portrait">
-      <img src="assets/img/demo-3.webp" alt="背景设置面板" width="756" height="1206">
-    </div>
-  </div>
-</section>
-
-<section class="section" id="preview">
+<section class="section" id="demo">
   <div class="wrap">
-    <img class="preview-wide" src="assets/img/demo-1.webp" alt="桌面预览：贴纸落在微光蓝桌面上" width="1920" height="1335">
+    <h2>产品演示</h2>
+    <div class="demo-cards">
+      <figure class="demo-card">
+        <div class="demo-card__img"><img src="assets/img/demo-1.webp" alt="桌面预览" width="1920" height="1335"></div>
+        <figcaption>桌面预览</figcaption>
+      </figure>
+      <figure class="demo-card">
+        <div class="demo-card__img"><img src="assets/img/demo-2.webp" alt="贴纸库面板" width="1920" height="1335"></div>
+        <figcaption>内置 500+ 张贴纸，持续更新</figcaption>
+      </figure>
+      <figure class="demo-card">
+        <div class="demo-card__img demo-card__img--portrait"><img src="assets/img/demo-3.webp" alt="背景设置面板" width="756" height="1206"></div>
+        <figcaption>桌面可定制</figcaption>
+      </figure>
+    </div>
   </div>
 </section>
 
@@ -203,11 +190,18 @@ async function fromSnapshot() {
   return await r.json();
 }
 (async function () {
-  let snap = null;
-  try { snap = await fromSnapshot(); } catch (e) {}
+  fromSnapshot().then(s => {
+    for (const key of ['mac', 'win']) {
+      const el = document.getElementById(key + 'Count');
+      if (typeof s[key] === 'number' && el.dataset.live !== '1') show(key, s[key]);
+    }
+  }).catch(() => {});
   for (const key of ['mac', 'win']) {
-    if (snap && typeof snap[key] === 'number') show(key, snap[key]);
-    try { show(key, await fromApi(TAGS[key], key)); } catch (e) {}
+    try {
+      const n = await fromApi(TAGS[key], key);
+      document.getElementById(key + 'Count').dataset.live = '1';
+      show(key, n);
+    } catch (e) {}
   }
 })();
 </script>
