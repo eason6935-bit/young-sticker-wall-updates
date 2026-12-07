@@ -7,13 +7,13 @@
     <language>zh-cn</language>
     <item>
       <title>Windows 1.0.2</title>
-      <pubDate>Mon, 07 Dec 2026 12:06:25 +0800</pubDate>
+      <pubDate>Mon, 07 Dec 2026 12:57:46 +0800</pubDate>
       <sparkle:version>102</sparkle:version>
       <sparkle:shortVersionString>1.0.2</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>19041</sparkle:minimumSystemVersion>
-      <description><![CDATA[Windows 修复版：内置 WebView2 安装器；修复贴纸卡顿、卡在天上、铺不满、点击无响应、YOUNG 不居中。]]></description>
+      <description><![CDATA[修复安装向导卡住、Windows 假标题栏、贴纸格子空白；物理与性能修复]]></description>
       <enclosure url="https://ghfast.top/https://github.com/eason6935-bit/young-sticker-wall-updates/releases/download/win-v1.0.2/YoungStickerWall-Windows-1.0.2.zip" length="75120591" type="application/octet-stream"
-                 sparkle:edSignature="S0lWePSGclpxDDGzUUmW+oZRpaeFGqegA7vMuiKVqz9Pj7QmGa+4RAxtmdBsbONX1dTvWTua5GW6GqwV21rXCg=="/>
+                 sparkle:edSignature="VxlTZDduX8+6Gtzxc8zPEKlrHUo3P6966/KiwBD0h4C9N7wB+OEkRYFwd1nCOXu4yaUr3CqrEbAIlnDI+zzjCg=="/>
       <otaMirrors>
         <otaUrl>https://ghfast.top/https://github.com/eason6935-bit/young-sticker-wall-updates/releases/download/win-v1.0.2/YoungStickerWall-Windows-1.0.2.zip</otaUrl>
         <otaUrl>https://github.com/eason6935-bit/young-sticker-wall-updates/releases/download/win-v1.0.2/YoungStickerWall-Windows-1.0.2.zip</otaUrl>
