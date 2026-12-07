@@ -161,17 +161,6 @@ p { margin: 0; }
 .faq-list details[open] summary::after { content: "−"; }
 .faq-list p { margin-top: 16px; color: var(--muted); font-size: 15px; line-height: 1.7; }
 
-/* ---------- community ---------- */
-#community { background: var(--bg-deep); }
-.community-card { display: grid; grid-template-columns: minmax(0, 1fr) 320px; gap: clamp(32px, 5vw, 72px); align-items: center; padding: clamp(32px, 5vw, 56px); border: 1px solid var(--line); border-radius: var(--radius); color: var(--ink); background: var(--surface); }
-.community-text h2 { font-size: clamp(32px, 3.6vw, 48px); }
-.community-text p { margin-top: 16px; color: var(--muted); }
-.community-no { font-family: var(--font-mono); font-size: 14px; }
-.community-no b { color: var(--accent); font-size: 18px; }
-.community-qr { display: block; width: 100%; max-width: 320px; justify-self: end; overflow: hidden; border: 1px solid var(--line); border-radius: var(--radius-sm); background: var(--paper); transition: transform .25s var(--ease), border-color .25s var(--ease); }
-.community-qr:hover { transform: translateY(-4px); border-color: var(--line-hover); }
-.community-qr img { display: block; width: 100%; height: auto; }
-
 /* ---------- footer ---------- */
 .site-footer { border-top: 1px solid var(--line-soft); padding: clamp(64px, 7vw, 96px) 0 32px; color: var(--ink); background: var(--bg-deep); }
 .site-footer h2 { font-size: clamp(34px, 5vw, 64px); }
@@ -228,8 +217,6 @@ p { margin: 0; }
   .faq-list { gap: 12px; margin-top: 32px; }
   .faq-list details { padding: 20px; }
   .faq-list summary { padding-right: 24px; font-size: 16px; }
-  .community-card { grid-template-columns: minmax(0, 1fr); gap: 28px; padding: 28px; }
-  .community-qr { max-width: 260px; justify-self: start; }
   .footer-bottom { flex-direction: column; align-items: flex-start; margin-top: 48px; }
 }
 
@@ -238,7 +225,5 @@ p { margin: 0; }
   h2 { font-size: clamp(30px, 9vw, 40px); }
   .hero-stage { margin-top: 40px; }
   .demo-card__img { height: 176px; }
-  .community-qr { max-width: 220px; }
   .site-footer h2 { font-size: 38px; }
 }
-
