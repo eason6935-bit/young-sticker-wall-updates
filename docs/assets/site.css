@@ -79,8 +79,6 @@ p { margin: 0; }
 .btn:active { transform: translateY(0); }
 .btn--ghost { background: transparent; color: var(--ink); border: 1px solid var(--line); }
 .btn--ghost:hover { background: var(--surface); color: var(--ink); }
-.link-inline { display: inline-flex; align-items: center; min-height: 44px; font-size: 15px; font-weight: 600; color: var(--accent); border-bottom: 1px solid var(--line); transition: border-color .2s; }
-.link-inline:hover { border-color: var(--accent); }
 
 /* ---------- hero ---------- */
 .hero { position: relative; overflow: clip; padding: clamp(72px, 9vw, 120px) 0 clamp(96px, 11vw, 150px); isolation: isolate; }
@@ -132,7 +130,6 @@ p { margin: 0; }
 .feature-visual { position: relative; }
 .feature-visual img { display: block; width: 100%; border-radius: var(--radius); box-shadow: var(--shadow); }
 .feature-visual--portrait { width: min(100%, 330px); margin-inline: auto; }
-.feature-visual video { display: block; width: 100%; border-radius: var(--radius); box-shadow: var(--shadow); border: 1px solid var(--line); aspect-ratio: 9 / 16; object-fit: contain; background: var(--bg-deep); }
 
 /* ---------- download ---------- */
 #download { background: var(--bg-deep); }
