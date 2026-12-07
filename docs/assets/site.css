@@ -180,3 +180,7 @@ p { margin: 0; }
   .community-card { grid-template-columns: minmax(0, 1fr); gap: 24px; padding: 24px; }
   .community-qr { width: 200px; margin-inline: auto; }
 }
+
+/* ---------- hero video ---------- */
+.hero-video { width: min(100%, 360px); margin: 8px auto 0; border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow); background: var(--navy); }
+.hero-video video { display: block; width: 100%; height: auto; aspect-ratio: 9 / 16; object-fit: contain; }
