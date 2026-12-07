@@ -27,9 +27,9 @@
   --sticker-shadow: rgba(0, 6, 20, 0.55);
   --line-hover: rgba(121, 176, 255, 0.45);
 
-  --font-display: "Gabarito", "PingFang SC", "Microsoft YaHei", -apple-system, sans-serif;
-  --font-text: "PingFang SC", "Microsoft YaHei", -apple-system, sans-serif;
-  --font-mono: "SFMono-Regular", ui-monospace, Menlo, monospace;
+  --font-display: "Geist", "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+  --font-text: "Geist", "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+  --font-mono: "Geist Mono", ui-monospace, Menlo, monospace;
 
   --radius: 20px;
   --radius-sm: 12px;
@@ -38,6 +38,11 @@
   --wrap: 1200px;
   --ease: cubic-bezier(.22, 1, .36, 1);
 }
+
+@font-face { font-family: "Geist"; src: url("fonts/geist.woff2") format("woff2"); font-style: normal; font-weight: 100 900; font-display: swap; }
+@font-face { font-family: "Geist Mono"; src: url("fonts/geist-mono.woff2") format("woff2"); font-style: normal; font-weight: 100 900; font-display: swap; }
+@font-face { font-family: "Noto Sans SC"; src: url("fonts/noto-sc-regular.woff2") format("woff2"); font-style: normal; font-weight: 400; font-display: swap; }
+@font-face { font-family: "Noto Sans SC"; src: url("fonts/noto-sc-bold.woff2") format("woff2"); font-style: normal; font-weight: 700; font-display: swap; }
 
 *, *::before, *::after { box-sizing: border-box; }
 html { scroll-behavior: smooth; overflow-x: clip; }
@@ -93,7 +98,7 @@ p { margin: 0; }
 .hero-lede { font-size: clamp(17px, 1.8vw, 21px); color: var(--muted); max-width: 460px; line-height: 1.7; }
 .hero-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 16px 24px; margin-top: 64px; }
 .hero-facts { display: flex; flex-wrap: wrap; gap: 12px 32px; margin-top: 56px; padding-top: 24px; padding-bottom: 16px; border-top: 1px solid var(--line); }
-.hero-facts span { font-family: var(--font-mono); font-size: 12px; color: var(--muted-2); }
+.hero-facts span { font-family: var(--font-mono); font-size: 14px; color: var(--muted-2); }
 .hero-facts b { color: var(--ink); font-weight: 500; }
 
 /* 主视觉舞台 + 真实贴纸散落 */
@@ -117,7 +122,7 @@ p { margin: 0; }
 /* ---------- strip ---------- */
 .strip { border-top: 1px solid var(--line-soft); border-bottom: 1px solid var(--line-soft); background: var(--bg-deep); }
 .strip .wrap { display: flex; flex-wrap: wrap; gap: 12px 40px; align-items: center; justify-content: space-between; padding: 24px 0; }
-.strip span { font-family: var(--font-mono); font-size: 12px; color: var(--muted-2); }
+.strip span { font-family: var(--font-mono); font-size: 14px; color: var(--muted-2); }
 .strip b { color: var(--ink); font-weight: 500; }
 
 /* ---------- demo cards ---------- */
@@ -202,7 +207,7 @@ p { margin: 0; }
   .hero-lede { font-size: 16px; max-width: none; }
   .hero-actions { margin-top: 28px; }
   .hero-facts { gap: 8px 20px; margin-top: 32px; padding-top: 20px; }
-  .hero-facts span { font-size: 11px; }
+  .hero-facts span { font-size: 13px; }
   .hero-stage { margin-top: 48px; }
   .sticker { width: 52px !important; }
   .s1 { left: 3%; top: -8%; }
@@ -211,7 +216,7 @@ p { margin: 0; }
   .s4 { right: 3%; bottom: -10%; }
   .s7 { display: none; }
   .strip .wrap { justify-content: flex-start; gap: 8px 20px; padding: 20px 0; }
-  .strip span { font-size: 11px; }
+  .strip span { font-size: 13px; }
   .section { padding: 56px 0; }
   .demo-cards, .dl-list, .faq-list { grid-template-columns: minmax(0, 1fr); }
   .demo-cards { gap: 16px; margin-top: 28px; }
