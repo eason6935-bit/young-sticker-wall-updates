@@ -6,6 +6,20 @@
     <description>Young 贴纸乐园 Windows 最新版</description>
     <language>zh-cn</language>
     <item>
+      <title>Windows 1.0.4</title>
+      <pubDate>Mon, 07 Dec 2026 18:59:30 +0800</pubDate>
+      <sparkle:version>104</sparkle:version>
+      <sparkle:shortVersionString>1.0.4</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>19041</sparkle:minimumSystemVersion>
+      <description><![CDATA[修复部分电脑桌面挂载失败：增加多候选目标挂载、4 次重试、失败提示与诊断日志；保留设置面板按钮修复。]]></description>
+      <enclosure url="https://ghfast.top/https://github.com/eason6935-bit/young-sticker-wall-updates/releases/download/win-v1.0.4/YoungStickerWall-Windows-1.0.4.zip" length="75130244" type="application/octet-stream"
+                 sparkle:edSignature="hKM+Gxs6NxCh9ZCZLiPNv0T9umWhBwMiQe16p2YohrVDYmPj2dgJf6E+oY2AVQtfvoFIaJFwuj+Nm5fhHLnoCA=="/>
+      <otaMirrors>
+        <otaUrl>https://ghfast.top/https://github.com/eason6935-bit/young-sticker-wall-updates/releases/download/win-v1.0.4/YoungStickerWall-Windows-1.0.4.zip</otaUrl>
+        <otaUrl>https://github.com/eason6935-bit/young-sticker-wall-updates/releases/download/win-v1.0.4/YoungStickerWall-Windows-1.0.4.zip</otaUrl>
+      </otaMirrors>
+    </item>
+<item>
       <title>Windows 1.0.3</title>
       <pubDate>Mon, 07 Dec 2026 18:34:00 +0800</pubDate>
       <sparkle:version>103</sparkle:version>
