@@ -160,6 +160,7 @@ p { margin: 0; }
 .faq-list summary::after { content: "+"; position: absolute; right: 0; top: 0; color: var(--accent); font-weight: 500; }
 .faq-list details[open] summary::after { content: "−"; }
 .faq-list p { margin-top: 16px; color: var(--muted); font-size: 15px; line-height: 1.7; }
+.faq-list details:last-child:nth-child(odd) { grid-column: 1 / -1; }
 
 /* ---------- footer ---------- */
 .site-footer { border-top: 1px solid var(--line-soft); padding: clamp(64px, 7vw, 96px) 0 32px; color: var(--ink); background: var(--bg-deep); }
