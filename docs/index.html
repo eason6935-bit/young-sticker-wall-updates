@@ -14,7 +14,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#07182f">
 <link rel="icon" href="favicon.png" type="image/png">
-<link rel="stylesheet" href="assets/site.css?v=20261208x">
+<link rel="stylesheet" href="assets/site.css?v=20261208y">
 </head>
 <body>
 
@@ -101,19 +101,19 @@
         <p class="dl-alt">下载慢？<a href="https://ghfast.top/https://github.com/eason6935-bit/young-sticker-wall-updates/releases/download/v1.0.6/YoungStickerWall-macOS-1.0.6.dmg">改用高速镜像</a></p>
       </div>
       <div class="dl-card">
-        <span class="dl-version">v1.1.0</span>
+        <span class="dl-version">v1.1.1</span>
         <h3>Windows 版</h3>
         <p class="dl-meta">
           <span>Windows 10 2004 或更新、Windows 11</span>
           <span>64 位</span>
           <span>单文件安装器</span>
         </p>
-        <a class="btn" id="winBtn" href="https://github.com/eason6935-bit/young-sticker-wall-updates/releases/download/win-v1.1.0/YoungStickerWall-Setup.exe?v=20261208x">下载 Windows 版</a>
+        <a class="btn" id="winBtn" href="https://github.com/eason6935-bit/young-sticker-wall-updates/releases/download/win-v1.1.1/YoungStickerWall-Setup.exe?v=20261208y">下载 Windows 版</a>
         <div class="dl-foot">
           <a href="Young贴纸乐园-Windows安装说明.pdf?v=20261207h" download="Young贴纸乐园-Windows安装说明.pdf">安装使用说明（PDF）</a>
           <span class="dl-count" id="winCount">下载量加载中</span>
         </div>
-        <p class="dl-alt">下载慢？<a href="https://ghfast.top/https://github.com/eason6935-bit/young-sticker-wall-updates/releases/download/win-v1.1.0/YoungStickerWall-Setup.exe?v=20261208x">改用高速镜像</a></p>
+        <p class="dl-alt">下载慢？<a href="https://ghfast.top/https://github.com/eason6935-bit/young-sticker-wall-updates/releases/download/win-v1.1.1/YoungStickerWall-Setup.exe?v=20261208y">改用高速镜像</a></p>
       </div>
     </div>
     <p class="download-note">一个安装包自动适配系统版本，无需分辨版本。装好后在菜单栏（Mac）或任务栏（Windows）找到小羊图标即可开始。</p>
@@ -126,7 +126,7 @@
     <div class="faq-list">
       <details><summary>贴纸是内置的吗？需要联网吗？</summary><p>500 张贴纸全部内置在安装包里，安装后完全离线可用，不需要网盘，也不用每次联网下载素材。</p></details>
       <details><summary>怎么更新到新版本？</summary><p>打开应用，在小羊菜单里点「检查更新」，会自动下载并安装新版本，你搭配好的贴纸和尺寸会保留。如果 Windows 更新后桌面壁纸仍没反应，直接重新下载本页完整安装包覆盖安装一次，安装器会自动清理旧版本。</p></details>
-      <details><summary>Windows 点了「设为桌面」没反应？</summary><p>v1.1.0 根据诊断日志根治：旧版把壁纸挂到 Progman 被系统桌面盖住；新版改挂真正的 WorkerW 壁纸层，桌面会显示贴纸。老版本请重新下载本页完整安装包覆盖安装，装好后 App 目录的 version.txt 显示「1.1.0 / 110」即为新版。若仍有问题，点小羊菜单「查看诊断日志」把打开的内容发给管理员。</p></details>
+      <details><summary>Windows 点了「设为桌面」没反应？</summary><p>v1.1.1 双重保障：优先挂到真正的 WorkerW 壁纸层；若电脑没有 WorkerW，则用可见兜底模式显示贴纸，绝不会再出现「报成功但桌面没变化」。老版本请重新下载本页完整安装包覆盖安装，装好后 App 目录的 version.txt 显示「1.1.1 / 111」即为新版。若仍有问题，点小羊菜单「查看诊断日志」把打开的内容发给管理员。</p></details>
       <details><summary>可以关掉吗？会不会一直占着桌面？</summary><p>随时可以在小羊菜单里关闭桌面壁纸或退出应用。桌面静止时贴纸完全休眠，不占用处理器。</p></details>
       <details><summary>macOS 提示「无法验证开发者」怎么办？</summary><p>这是未签名应用的正常提示。到 系统设置 → 隐私与安全性，找到提示后点「仍要打开」即可。详细截图见安装说明 PDF。</p></details>
       <details><summary>Windows 提示系统版本过低怎么办？</summary><p>不用换包。当前安装包会自动切换到兼容模式，按提示完成安装即可。仍需 64 位系统。</p></details>
@@ -181,7 +181,7 @@ async function fromApi() {
   return out;
 }
 async function fromSnapshot() {
-  const r = await fetch('downloads.json?v=20261208x', { cache: 'no-store' });
+  const r = await fetch('downloads.json?v=20261208y', { cache: 'no-store' });
   if (!r.ok) throw new Error('no snapshot');
   return await r.json();
 }
