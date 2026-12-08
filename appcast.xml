@@ -6,6 +6,24 @@
     <description>Young 贴纸乐园 最新版本</description>
     <language>zh-cn</language>
     <item>
+      <title>1.0.6</title>
+      <pubDate>Tue, 08 Dec 2026 10:24:01 +0800</pubDate>
+      <sparkle:version>106</sparkle:version>
+      <sparkle:shortVersionString>1.0.6</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[修复部分 Mac 点击设为桌面无反应（状态已开时强制重新挂载，并加入桌面层级校验重试）；修复自定义背景图上传无反应（补齐 WKWebView 文件选择面板）。]]></description>
+      <enclosure url="https://ghfast.top/https://github.com/eason6935-bit/young-sticker-wall-updates/releases/download/v1.0.6/YoungStickerWall-1.0.6.zip"
+                 length="8935542" type="application/octet-stream"
+                 sparkle:edSignature="oVC/kKcVK3h3tBClWYzTx/lG0rQsrims7SN8V6xayz4TvfxiwATPoYH3MhzGTawD9M2dgXYqlOdvFTyCHWstDg=="/>
+      <otaMirrors>
+        <otaUrl>https://ghfast.top/https://github.com/eason6935-bit/young-sticker-wall-updates/releases/download/v1.0.6/YoungStickerWall-1.0.6.zip</otaUrl>
+        <otaUrl>https://cdn.jsdelivr.net/gh/eason6935-bit/young-sticker-wall-updates@main/releases/v1.0.6/YoungStickerWall-1.0.6.zip</otaUrl>
+        <otaUrl>https://gcore.jsdelivr.net/gh/eason6935-bit/young-sticker-wall-updates@main/releases/v1.0.6/YoungStickerWall-1.0.6.zip</otaUrl>
+        <otaUrl>https://ghfast.top/https://raw.githubusercontent.com/eason6935-bit/young-sticker-wall-updates/main/releases/v1.0.6/YoungStickerWall-1.0.6.zip</otaUrl>
+        <otaUrl>https://github.com/eason6935-bit/young-sticker-wall-updates/releases/download/v1.0.6/YoungStickerWall-1.0.6.zip</otaUrl>
+      </otaMirrors>
+    </item>
+<item>
       <title>1.0.5</title>
       <pubDate>Fri, 04 Dec 2026 18:55:21 +0800</pubDate>
       <sparkle:version>105</sparkle:version>
