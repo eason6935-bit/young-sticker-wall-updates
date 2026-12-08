@@ -6,6 +6,22 @@
     <description>Young 贴纸乐园 Windows 最新版</description>
     <language>zh-cn</language>
     <item>
+      <title>Windows 1.1.2</title>
+      <pubDate>Tue, 08 Dec 2026 12:51:44 +0800</pubDate>
+      <sparkle:version>112</sparkle:version>
+      <sparkle:shortVersionString>1.1.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>19041</sparkle:minimumSystemVersion>
+      <description><![CDATA[回答「没有 WorkerW 怎么办」：新增第三种壁纸层——如果 Explorer 不生成 WorkerW，就把壁纸窗口挂进 SHELLDLL_DefView（桌面图标容器）内部并压到图标之下，同样能在图标之下、壁纸之上显示，不依赖 WorkerW。
+
+现在挂载层级优先级：CleanWorkerW → NextWorkerW → InsideDefView → 可见 NOTOPMOST 兜底。日志会写明找到几个 WorkerW、DefView 句柄、最终挂到哪一层。绝不再挂 Progman（假成功）。]]></description>
+      <enclosure url="https://ghfast.top/https://github.com/eason6935-bit/young-sticker-wall-updates/releases/download/win-v1.1.2/YoungStickerWall-Windows-1.1.2.zip" length="75132820" type="application/octet-stream"
+                 sparkle:edSignature="ythYFaLD0U8qjkhIRKBT2eBWrQbhCQJVDcWhcWgIp6yHIrJ/meM1tTbbzwqDp8eFBg1zsOwseofxkP9UQG3xDA=="/>
+      <otaMirrors>
+        <otaUrl>https://ghfast.top/https://github.com/eason6935-bit/young-sticker-wall-updates/releases/download/win-v1.1.2/YoungStickerWall-Windows-1.1.2.zip</otaUrl>
+        <otaUrl>https://github.com/eason6935-bit/young-sticker-wall-updates/releases/download/win-v1.1.2/YoungStickerWall-Windows-1.1.2.zip</otaUrl>
+      </otaMirrors>
+    </item>
+<item>
       <title>Windows 1.1.1</title>
       <pubDate>Tue, 08 Dec 2026 12:18:37 +0800</pubDate>
       <sparkle:version>111</sparkle:version>
