@@ -6,6 +6,20 @@
     <description>Young 贴纸乐园 Windows 最新版</description>
     <language>zh-cn</language>
     <item>
+      <title>Windows 1.0.5</title>
+      <pubDate>Tue, 08 Dec 2026 09:57:14 +0800</pubDate>
+      <sparkle:version>105</sparkle:version>
+      <sparkle:shortVersionString>1.0.5</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>19041</sparkle:minimumSystemVersion>
+      <description><![CDATA[修复部分 Windows 电脑桌面挂载失败：按微软 SetParent 规范先清 WS_POPUP、设置 WS_CHILD，再挂 Progman/WorkerW；增加桌面兜底与更精确错误日志。]]></description>
+      <enclosure url="https://ghfast.top/https://github.com/eason6935-bit/young-sticker-wall-updates/releases/download/win-v1.0.5/YoungStickerWall-Windows-1.0.5.zip" length="75131082" type="application/octet-stream"
+                 sparkle:edSignature="JOo59H2qpb8VXOdM7eETWA0/NfldT87cA48AzVmUtYHZ9JO/55taRcZro29G/6K5dAI0sqAzkmcu8BSz3cPIBw=="/>
+      <otaMirrors>
+        <otaUrl>https://ghfast.top/https://github.com/eason6935-bit/young-sticker-wall-updates/releases/download/win-v1.0.5/YoungStickerWall-Windows-1.0.5.zip</otaUrl>
+        <otaUrl>https://github.com/eason6935-bit/young-sticker-wall-updates/releases/download/win-v1.0.5/YoungStickerWall-Windows-1.0.5.zip</otaUrl>
+      </otaMirrors>
+    </item>
+<item>
       <title>Windows 1.0.4</title>
       <pubDate>Mon, 07 Dec 2026 18:59:30 +0800</pubDate>
       <sparkle:version>104</sparkle:version>
