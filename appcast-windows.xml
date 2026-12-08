@@ -6,6 +6,20 @@
     <description>Young 贴纸乐园 Windows 最新版</description>
     <language>zh-cn</language>
     <item>
+      <title>Windows 1.0.7</title>
+      <pubDate>Tue, 08 Dec 2026 10:42:02 +0800</pubDate>
+      <sparkle:version>107</sparkle:version>
+      <sparkle:shortVersionString>1.0.7</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>19041</sparkle:minimumSystemVersion>
+      <description><![CDATA[一次性修复桌面挂载：安装器强制清理并替换旧版本；OTA 替换前强杀旧进程；SetParent 被拦截时改用可见兜底壁纸模式，不再收起窗口；诊断日志写入 version=1.0.7/107。已装旧版请重新下载完整安装包覆盖安装。]]></description>
+      <enclosure url="https://ghfast.top/https://github.com/eason6935-bit/young-sticker-wall-updates/releases/download/win-v1.0.7/YoungStickerWall-Windows-1.0.7.zip" length="75128901" type="application/octet-stream"
+                 sparkle:edSignature="sUqxBOJgyc43Z86RXDx1PRdVSuMSRblAknRUBaaEv0PbpYZPLVHQL0Aij6jGkYtm89QmPHFNpPFyVYZovDWlAA=="/>
+      <otaMirrors>
+        <otaUrl>https://ghfast.top/https://github.com/eason6935-bit/young-sticker-wall-updates/releases/download/win-v1.0.7/YoungStickerWall-Windows-1.0.7.zip</otaUrl>
+        <otaUrl>https://github.com/eason6935-bit/young-sticker-wall-updates/releases/download/win-v1.0.7/YoungStickerWall-Windows-1.0.7.zip</otaUrl>
+      </otaMirrors>
+    </item>
+<item>
       <title>Windows 1.0.6</title>
       <pubDate>Tue, 08 Dec 2026 10:07:52 +0800</pubDate>
       <sparkle:version>106</sparkle:version>
