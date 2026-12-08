@@ -181,7 +181,7 @@ async function fromApi() {
   return out;
 }
 async function fromSnapshot() {
-  const r = await fetch('downloads.json?v=20261208t', { cache: 'no-store' });
+  const r = await fetch('downloads.json?v=20261208u', { cache: 'no-store' });
   if (!r.ok) throw new Error('no snapshot');
   return await r.json();
 }
