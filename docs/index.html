@@ -14,7 +14,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#07182f">
 <link rel="icon" href="favicon.png" type="image/png">
-<link rel="stylesheet" href="assets/site.css?v=20261208p">
+<link rel="stylesheet" href="assets/site.css?v=20261208q">
 </head>
 <body>
 
@@ -86,7 +86,7 @@
     <p class="dl-lead">选你的系统，点击直接下载。安装包里已经包含全部贴纸和使用说明。</p>
     <div class="dl-list">
       <div class="dl-card">
-        <span class="dl-version">v1.0.6</span>
+        <span class="dl-version">v1.0.5</span>
         <h3>macOS 版</h3>
         <p class="dl-meta">
           <span>macOS 13 或更新</span>
@@ -108,12 +108,12 @@
           <span>64 位</span>
           <span>单文件安装器</span>
         </p>
-        <a class="btn" id="winBtn" href="https://github.com/eason6935-bit/young-sticker-wall-updates/releases/download/win-v1.0.6/YoungStickerWall-Setup.exe?v=20261208p">下载 Windows 版</a>
+        <a class="btn" id="winBtn" href="https://github.com/eason6935-bit/young-sticker-wall-updates/releases/download/win-v1.0.6/YoungStickerWall-Setup.exe?v=20261208q">下载 Windows 版</a>
         <div class="dl-foot">
           <a href="Young贴纸乐园-Windows安装说明.pdf?v=20261207h" download="Young贴纸乐园-Windows安装说明.pdf">安装使用说明（PDF）</a>
           <span class="dl-count" id="winCount">下载量加载中</span>
         </div>
-        <p class="dl-alt">下载慢？<a href="https://ghfast.top/https://github.com/eason6935-bit/young-sticker-wall-updates/releases/download/win-v1.0.6/YoungStickerWall-Setup.exe?v=20261208p">改用高速镜像</a></p>
+        <p class="dl-alt">下载慢？<a href="https://ghfast.top/https://github.com/eason6935-bit/young-sticker-wall-updates/releases/download/win-v1.0.6/YoungStickerWall-Setup.exe?v=20261208q">改用高速镜像</a></p>
       </div>
     </div>
     <p class="download-note">一个安装包自动适配系统版本，无需分辨版本。装好后在菜单栏（Mac）或任务栏（Windows）找到小羊图标即可开始。</p>
@@ -152,24 +152,35 @@
 </footer>
 
 <script>
-/* 下载量取自 GitHub Release 官方 download_count，是唯一可核验的真实下载数据。
-   镜像通道不计入下载量。API 限流时回退到仓库内的静态快照。 */
+/* 下载量取自 GitHub Release 官方 download_count，并汇总所有历史版本，显示累计下载量。
+   GitHub 的计数是「资产级别」的：每换一个新 Release / 新安装包，资产就从 0 开始。
+   所以这里把每个 Release 里的安装包资产相加，而不是只读当前版本；镜像不计入。 */
 const REPO = 'eason6935-bit/young-sticker-wall-updates';
-const TAGS = { mac: 'v1.0.5', win: 'win-v1.0.6' };
-const ASSETS = { mac: 'YoungStickerWall-macOS-1.0.5.dmg', win: 'YoungStickerWall-Setup.exe' };
+const INSTALLER = {
+  mac: name => /\.dmg$/i.test(name) && /mac/i.test(name),
+  win: name => /^youngstickerwall-(setup|compatibility-setup)\.exe$/i.test(name)
+};
 function show(key, n) {
   if (typeof n === 'number') document.getElementById(key + 'Count').textContent = '已下载 ' + n.toLocaleString() + ' 次';
 }
-async function fromApi(tag, key) {
-  const r = await fetch('https://api.github.com/repos/' + REPO + '/releases/tags/' + tag, { cache: 'no-store' });
+async function fromApi() {
+  const r = await fetch('https://api.github.com/repos/' + REPO + '/releases?per_page=100', { cache: 'no-store' });
   if (!r.ok) throw new Error('rate limited');
-  const d = await r.json();
-  const a = (d.assets || []).find(x => x.name === ASSETS[key]);
-  if (!a || typeof a.download_count !== 'number') throw new Error('no asset');
-  return a.download_count;
+  const list = await r.json();
+  const out = { mac: 0, win: 0 };
+  for (const rel of list) {
+    if (!rel || rel.draft) continue;
+    for (const a of (rel.assets || [])) {
+      if (typeof a.download_count !== 'number') continue;
+      if (INSTALLER.mac(a.name)) out.mac += a.download_count;
+      if (INSTALLER.win(a.name)) out.win += a.download_count;
+    }
+  }
+  if (out.mac + out.win === 0) throw new Error('no download data');
+  return out;
 }
 async function fromSnapshot() {
-  const r = await fetch('downloads.json', { cache: 'no-store' });
+  const r = await fetch('downloads.json?v=20261208q', { cache: 'no-store' });
   if (!r.ok) throw new Error('no snapshot');
   return await r.json();
 }
@@ -180,13 +191,13 @@ async function fromSnapshot() {
       if (typeof s[key] === 'number' && el.dataset.live !== '1') show(key, s[key]);
     }
   }).catch(() => {});
-  for (const key of ['mac', 'win']) {
-    try {
-      const n = await fromApi(TAGS[key], key);
-      document.getElementById(key + 'Count').dataset.live = '1';
-      show(key, n);
-    } catch (e) {}
-  }
+  fromApi().then(s => {
+    for (const key of ['mac', 'win']) {
+      const el = document.getElementById(key + 'Count');
+      el.dataset.live = '1';
+      show(key, s[key]);
+    }
+  }).catch(() => {});
 })();
 </script>
 </body>
