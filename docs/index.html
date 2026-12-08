@@ -14,7 +14,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#07182f">
 <link rel="icon" href="favicon.png" type="image/png">
-<link rel="stylesheet" href="assets/site.css?v=20261208n">
+<link rel="stylesheet" href="assets/site.css?v=20261208p">
 </head>
 <body>
 
@@ -86,7 +86,7 @@
     <p class="dl-lead">选你的系统，点击直接下载。安装包里已经包含全部贴纸和使用说明。</p>
     <div class="dl-list">
       <div class="dl-card">
-        <span class="dl-version">v1.0.5</span>
+        <span class="dl-version">v1.0.6</span>
         <h3>macOS 版</h3>
         <p class="dl-meta">
           <span>macOS 13 或更新</span>
@@ -101,19 +101,19 @@
         <p class="dl-alt">下载慢？<a href="https://ghfast.top/https://github.com/eason6935-bit/young-sticker-wall-updates/releases/download/v1.0.5/YoungStickerWall-macOS-1.0.5.dmg">改用高速镜像</a></p>
       </div>
       <div class="dl-card">
-        <span class="dl-version">v1.0.5</span>
+        <span class="dl-version">v1.0.6</span>
         <h3>Windows 版</h3>
         <p class="dl-meta">
           <span>Windows 10 2004 或更新、Windows 11</span>
           <span>64 位</span>
           <span>单文件安装器</span>
         </p>
-        <a class="btn" id="winBtn" href="https://github.com/eason6935-bit/young-sticker-wall-updates/releases/download/win-v1.0.5/YoungStickerWall-Setup.exe?v=20261208n">下载 Windows 版</a>
+        <a class="btn" id="winBtn" href="https://github.com/eason6935-bit/young-sticker-wall-updates/releases/download/win-v1.0.6/YoungStickerWall-Setup.exe?v=20261208p">下载 Windows 版</a>
         <div class="dl-foot">
           <a href="Young贴纸乐园-Windows安装说明.pdf?v=20261207h" download="Young贴纸乐园-Windows安装说明.pdf">安装使用说明（PDF）</a>
           <span class="dl-count" id="winCount">下载量加载中</span>
         </div>
-        <p class="dl-alt">下载慢？<a href="https://ghfast.top/https://github.com/eason6935-bit/young-sticker-wall-updates/releases/download/win-v1.0.5/YoungStickerWall-Setup.exe?v=20261208n">改用高速镜像</a></p>
+        <p class="dl-alt">下载慢？<a href="https://ghfast.top/https://github.com/eason6935-bit/young-sticker-wall-updates/releases/download/win-v1.0.6/YoungStickerWall-Setup.exe?v=20261208p">改用高速镜像</a></p>
       </div>
     </div>
     <p class="download-note">一个安装包自动适配系统版本，无需分辨版本。装好后在菜单栏（Mac）或任务栏（Windows）找到小羊图标即可开始。</p>
@@ -155,7 +155,7 @@
 /* 下载量取自 GitHub Release 官方 download_count，是唯一可核验的真实下载数据。
    镜像通道不计入下载量。API 限流时回退到仓库内的静态快照。 */
 const REPO = 'eason6935-bit/young-sticker-wall-updates';
-const TAGS = { mac: 'v1.0.5', win: 'win-v1.0.5' };
+const TAGS = { mac: 'v1.0.5', win: 'win-v1.0.6' };
 const ASSETS = { mac: 'YoungStickerWall-macOS-1.0.5.dmg', win: 'YoungStickerWall-Setup.exe' };
 function show(key, n) {
   if (typeof n === 'number') document.getElementById(key + 'Count').textContent = '已下载 ' + n.toLocaleString() + ' 次';
