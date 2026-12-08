@@ -6,6 +6,20 @@
     <description>Young 贴纸乐园 Windows 最新版</description>
     <language>zh-cn</language>
     <item>
+      <title>Windows 1.0.9</title>
+      <pubDate>Tue, 08 Dec 2026 11:35:23 +0800</pubDate>
+      <sparkle:version>109</sparkle:version>
+      <sparkle:shortVersionString>1.0.9</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>19041</sparkle:minimumSystemVersion>
+      <description><![CDATA[修复壁纸窗口被沉到系统壁纸下导致点了设为桌面没变化：degraded 模式改用 NOTOPMOST；挂载幂等不再反复拆装；防止空配置覆盖已选贴纸；诊断日志加入配置与贴纸数量。请重新下载完整安装包覆盖安装。]]></description>
+      <enclosure url="https://ghfast.top/https://github.com/eason6935-bit/young-sticker-wall-updates/releases/download/win-v1.0.9/YoungStickerWall-Windows-1.0.9.zip" length="75132192" type="application/octet-stream"
+                 sparkle:edSignature="/y+Y3j2N5DmypodL3MM6CrP3gs0JULA1gEqB/r8s40y4Km/jTozy3FLZ1eV+CldJPpXrVsig+0o7ekN022THDA=="/>
+      <otaMirrors>
+        <otaUrl>https://ghfast.top/https://github.com/eason6935-bit/young-sticker-wall-updates/releases/download/win-v1.0.9/YoungStickerWall-Windows-1.0.9.zip</otaUrl>
+        <otaUrl>https://github.com/eason6935-bit/young-sticker-wall-updates/releases/download/win-v1.0.9/YoungStickerWall-Windows-1.0.9.zip</otaUrl>
+      </otaMirrors>
+    </item>
+<item>
       <title>Windows 1.0.8</title>
       <pubDate>Tue, 08 Dec 2026 11:02:09 +0800</pubDate>
       <sparkle:version>108</sparkle:version>
